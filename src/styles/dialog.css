@@ -1,0 +1,10 @@
+.scrim{position:fixed;inset:0;z-index:70;display:grid;align-items:end;justify-items:center;background:rgba(10,10,12,.45);animation:fade-in .2s ease both}
+.dialog{width:min(480px,100%);max-height:88vh;overflow:auto;background:var(--surface);color:var(--text);border-radius:var(--r-lg) var(--r-lg) 0 0;padding:var(--s5) var(--s5) calc(var(--s5) + env(safe-area-inset-bottom));box-shadow:var(--shadow);animation:sheet-in .3s var(--ease) both}
+@media (min-width:600px){.scrim{align-items:center;padding:var(--s4)}.dialog{border-radius:var(--r-lg)}}
+.dialog h2{margin:0 0 var(--s2);font:600 22px var(--font-write)}
+.dialog-body{margin-bottom:var(--s5);color:var(--muted)}
+.dialog-actions{display:flex;justify-content:flex-end;gap:var(--s3);flex-wrap:wrap}
+.tf{width:100%;min-height:44px;padding:0 var(--s4);border:1px solid var(--border);border-radius:var(--r-md);background:var(--surface2);color:var(--text);font:500 16px var(--font-ui);outline:0}
+.tf:focus{border-color:var(--accent)}
+@keyframes fade-in{from{opacity:0}}
+@keyframes sheet-in{from{opacity:0;transform:translateY(24px)}}

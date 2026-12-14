@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-accent="violet">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="description" content="Wordz: a premium word and character counter and writing workspace." />
+<meta name="theme-color" content="#f7f6f3" />
+<title>Wordz</title>
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="alternate icon" href="/favicon.ico" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Wordz" />
+<script>
+(function () {
+  try {
+    var r = document.documentElement, p = JSON.parse(localStorage.getItem('sys7:prefs') || 'null'), d = (p && p.d) || {};
+    var t = d.theme;
+    if (t !== 'light' && t !== 'dark' && t !== 'sepia') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var a = ['violet', 'blue', 'teal', 'rose', 'amber', 'green'].indexOf(d.accent) > -1 ? d.accent : 'violet';
+    r.dataset.theme = t;
+    r.dataset.accent = a;
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<div id="root"><div class="page" aria-hidden="true"><div class="sk sk-title"></div><div class="sk sk-card"></div></div></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

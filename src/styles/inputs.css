@@ -1,0 +1,20 @@
+.tg{flex:none;width:50px;height:30px;padding:3px;border:0;border-radius:999px;background:var(--surface2);box-shadow:inset 0 0 0 1px var(--border);cursor:pointer;transition:background var(--dur)}
+.tg i{display:block;width:24px;height:24px;border-radius:50%;background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform var(--dur) var(--ease)}
+.tg[aria-checked=true]{background:var(--accent)}
+.tg[aria-checked=true] i{transform:translateX(20px)}
+.sl{margin-top:var(--s3)}
+.sl-top{display:flex;justify-content:space-between;font-size:14px}
+.sl-top b{font-variant-numeric:tabular-nums}
+.sl-track{position:relative;height:36px;margin:0 12px;touch-action:none;cursor:pointer;outline:0}
+.sl-track::before,.sl-track i{content:"";position:absolute;left:0;right:0;top:15px;height:6px;border-radius:999px}
+.sl-track::before{background:var(--surface2);box-shadow:inset 0 0 0 1px var(--border)}
+.sl-track i{background:var(--accent);transform-origin:left}
+.sl-track u{position:absolute;top:6px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);box-shadow:var(--shadow)}
+.sl-track:focus-visible u{outline:2px solid var(--accent);outline-offset:2px}
+.sel{position:relative}
+.sel-btn{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-width:130px;min-height:44px;padding:0 var(--s3) 0 var(--s4);border:1px solid var(--border);border-radius:var(--r-md);background:var(--surface2);color:var(--text);font:500 15px var(--font-ui);cursor:pointer}
+.sel-list{position:absolute;z-index:30;right:0;top:calc(100% + 6px);min-width:100%;margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);box-shadow:var(--shadow);animation:sel-in .18s var(--ease) both}
+.sel-up .sel-list{top:auto;bottom:calc(100% + 6px)}
+.sel-list li{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:40px;padding:0 var(--s3);border-radius:var(--r-sm);cursor:pointer;white-space:nowrap}
+.sel-list li.on{background:var(--accent-soft)}
+@keyframes sel-in{from{opacity:0;transform:translateY(-4px)}}
